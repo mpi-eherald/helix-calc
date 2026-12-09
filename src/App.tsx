@@ -24,12 +24,12 @@ function App() {
       <br />
       <form action={calculatePitchFactor} className="w-fit border rounded-lg p-2 ml-2 flex flex-col">
         <label className="flex flex-row justify-between items-center">
-          Pitch
+          Desired Pitch
           <input type="text" name="pitch" className="w-fit border rounded-md ml-2 p-1" />
         </label>
         <br />
         <label className="flex flex-row justify-between items-center">
-          Pitch Factor
+          Current Pitch Factor
           <input type="text" name="pitchFactor" className="w-fit border rounded-md ml-2 p-1" />
         </label>
         <br />
