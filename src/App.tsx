@@ -1,0 +1,48 @@
+import { useState } from "react";
+
+function App() {
+  const [ pFactor2, setPFactor2 ] = useState<number>(0)
+
+  function calculatePitchFactor(formData: FormData) {
+    const p1: number = formData.get('pitch')
+    const pFactor1: number = formData.get('pitchFactor')
+    const pM: number = formData.get('measuredPitch')
+
+    const p2: number = p1 * pFactor1
+    const adjP2: number = (p1 * p2) / pM
+    const adjPF: number = adjP2 / p1
+
+    setPFactor2(adjPF)
+  }
+
+  return (
+    <>
+      <div>
+        <h1>Magnum Piering</h1>
+        <h2>Helix Flight Pitch Calculator</h2>
+      </div>
+      <br />
+      <form action={calculatePitchFactor} className="w-fit border rounded-lg p-2 ml-2 flex flex-col">
+        <label className="flex flex-row justify-between items-center">
+          Pitch
+          <input type="text" name="pitch" className="w-fit border rounded-md ml-2 p-1" />
+        </label>
+        <br />
+        <label className="flex flex-row justify-between items-center">
+          Pitch Factor
+          <input type="text" name="pitchFactor" className="w-fit border rounded-md ml-2 p-1" />
+        </label>
+        <br />
+        <label className="flex flex-row justify-between items-center">
+          Measured Pitch
+          <input type="text" name="measuredPitch" className="w-fit border rounded-md ml-2 p-1" />
+        </label>
+        <br />
+        <button type="submit">Calculate</button>
+      </form>
+      { pFactor2 == 0 ? <div></div> : <div>{pFactor2}</div> }
+    </>
+  )
+}
+
+export default App
