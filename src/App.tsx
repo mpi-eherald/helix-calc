@@ -39,7 +39,7 @@ function App() {
               type="text"
               name="p1"
               value={p1}
-              inputMode="numeric"
+              inputMode="decimal"
               onChange={(e) => setP1(e.target.value)}
               className="w-fit border rounded-md ml-2 p-1" />
           </label>
@@ -50,7 +50,7 @@ function App() {
               type="text"
               name="pFactor1"
               value={pFactor1}
-              inputMode="numeric"
+              inputMode="decimal"
               onChange={(e) => setPFactor1(e.target.value)}
               className="w-fit border rounded-md ml-2 p-1" />
           </label>
@@ -61,7 +61,7 @@ function App() {
               type="text"
               name="pM"
               value={pM}
-              inputMode="numeric"
+              inputMode="decimal"
               onChange={(e) => setPM(e.target.value)}
               className="w-fit border rounded-md ml-2 p-1" />
           </label>
