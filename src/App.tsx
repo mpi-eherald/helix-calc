@@ -35,17 +35,35 @@ function App() {
         <form action={calculatePitchFactor} className="w-fit p-2 ml-2 flex flex-col">
           <label className="flex flex-row justify-between items-center text-white">
             Desired Pitch
-            <input type="text" name="p1" value={p1} onChange={(e) => setP1(e.target.value)} className="w-fit border rounded-md ml-2 p-1" />
+            <input
+              type="text"
+              name="p1"
+              value={p1}
+              inputMode="numeric"
+              onChange={(e) => setP1(e.target.value)}
+              className="w-fit border rounded-md ml-2 p-1" />
           </label>
           <br />
           <label className="flex flex-row justify-between items-center text-white">
             Current Pitch Factor
-            <input type="text" name="pFactor1" value={pFactor1} onChange={(e) => setPFactor1(e.target.value)} className="w-fit border rounded-md ml-2 p-1" />
+            <input
+              type="text"
+              name="pFactor1"
+              value={pFactor1}
+              inputMode="numeric"
+              onChange={(e) => setPFactor1(e.target.value)}
+              className="w-fit border rounded-md ml-2 p-1" />
           </label>
           <br />
           <label className="flex flex-row justify-between items-center text-white">
             Measured Pitch
-            <input type="text" name="pM" value={pM} onChange={(e) => setPM(e.target.value)} className="w-fit border rounded-md ml-2 p-1" />
+            <input
+              type="text"
+              name="pM"
+              value={pM}
+              inputMode="numeric"
+              onChange={(e) => setPM(e.target.value)}
+              className="w-fit border rounded-md ml-2 p-1" />
           </label>
           <br />
           <button type="submit" className="w-fit border-2 rounded-md p-1 bg-magnum-main border-magnum-alt text-white shadow-md shadow-magnum-shadow transition-transform duration-150 ease-out active:scale-95 active:bg-magnum-alt hover:bg-magnum-alt">Calculate</button>
