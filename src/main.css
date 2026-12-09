@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+@theme {
+  --color-magnum-main: oklch(0.4068 0.1363 264.15);
+  --color-magnum-alt: oklch(0.6244 0.1363 264.15);
+  --color-magnum-shadow: oklch(0.269 0.1363 264.15);
+
+  --color-magnum-confirm: oklch(0.6046 0.1397 149.44);
+  --color-magnum-confirm-alt: oklch(0.7883 0.1397 149.44);
+  --color-magnum-confirm-shadow: oklch(0.4374 0.1397 144.46);
+
+  --color-magnum-delete: oklch(0.4882 0.1397 28.61);
+  --color-magnum-delete-alt: oklch(0.6481 0.1397 28.61);
+  --color-magnum-delete-shadow: oklch(0.3835 0.1397 28.61);
+}
