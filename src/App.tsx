@@ -24,7 +24,7 @@ function App() {
     <>
       <div>
         <h1 className="text-lg ml-2">Magnum Piering</h1>
-        <h2 className="text-md ml-2">Helix Flight Pitch Calculator</h2>
+        <h2 className="text-md ml-2">Helix Pitch Factor Calculator</h2>
       </div>
       <br />
       <form action={calculatePitchFactor} className="w-fit border rounded-lg p-2 ml-2 flex flex-col">
