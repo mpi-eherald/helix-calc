@@ -4,9 +4,9 @@ function App() {
   const [ pFactor2, setPFactor2 ] = useState<number>(0)
 
   function calculatePitchFactor(formData: FormData) {
-    const p1: number = formData.get('pitch')
-    const pFactor1: number = formData.get('pitchFactor')
-    const pM: number = formData.get('measuredPitch')
+    const p1 = Number(formData.get('pitch') as string)
+    const pFactor1 = Number(formData.get('pitchFactor') as string)
+    const pM: number = Number(formData.get('measuredPitch') as string)
 
     const p2: number = p1 * pFactor1
     const adjP2: number = (p1 * p2) / pM
